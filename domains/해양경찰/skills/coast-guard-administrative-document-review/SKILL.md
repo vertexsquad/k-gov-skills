@@ -1,6 +1,6 @@
 ---
 name: coast-guard-administrative-document-review
-description: "해양경찰 업무의 해양경찰 행정문서 검토 절차. 내부 administrative-document-draft-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "해양경찰 업무 중 비식별 처리한 연안 안전사고 보고서 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "해양경찰"
   capability: "administrative-document-draft-review"

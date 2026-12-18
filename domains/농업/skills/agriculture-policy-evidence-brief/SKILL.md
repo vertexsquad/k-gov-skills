@@ -1,6 +1,6 @@
 ---
 name: agriculture-policy-evidence-brief
-description: "농업 업무의 농업 정책·민원 브리프 절차. 내부 welfare-health-safety-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "농업 업무 중 농가 소득 보전 지원 문의에서 자료 조회가 차단된 이유와 담당기관 확인 항목을 정리합니다. 지원 대상 여부는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "농업"
   capability: "welfare-health-safety-research"

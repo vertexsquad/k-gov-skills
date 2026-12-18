@@ -7,12 +7,14 @@ import re
 import subprocess
 import sys
 import unittest
+from collections import defaultdict
 from copy import deepcopy
 from pathlib import Path
 from typing import Final
 
 from kgov_runtime.contracts import ContractId, OperationId, load_contracts
 from kgov_runtime.json_adapter import strict_json_loads
+from scripts import render_domain_skills
 from scripts.validate_catalog import validate
 
 ROOT: Final = Path(__file__).resolve().parents[1]
@@ -29,6 +31,77 @@ class GeneratedSkillContractTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.catalog = json.loads(CATALOG.read_bytes())
+
+    def routing_groups(self) -> dict[str, str]:
+        # Reconstruct the pre-pilot grouping independently of the new renderer.
+        groups = defaultdict(list)
+        for entry in self.catalog["domains"]:
+            domain = entry["domain"]
+            for skill in entry["skills"]:
+                description = (
+                    f"{domain} 업무의 {skill['title']} 절차. "
+                    f"내부 {skill['capability']} capability를 사용하며 "
+                    f"{skill['boundary']} 경계를 지킵니다."
+                )
+                groups[description.replace(domain, "<D>")].append(skill["name"])
+
+        collisions = [names for names in groups.values() if len(names) > 1]
+        self.assertEqual(18, len(collisions))
+        targets = {name: min(names) for names in collisions for name in names}
+        self.assertEqual(149, len(targets))
+        return targets
+
+    def test_routing_copy_matches_only_colliding_skills(self) -> None:
+        targets = self.routing_groups()
+        phrases = render_domain_skills.ROUTING_COPY
+        self.assertEqual(set(targets), set(phrases))
+        for name, text in phrases.items():
+            with self.subTest(name=name):
+                self.assertIsInstance(text, str)
+                self.assertTrue(text.strip())
+                self.assertEqual([text], text.splitlines())
+
+    def test_generated_routing_descriptions(self) -> None:
+        cues = {}
+        for entry in self.catalog["domains"]:
+            domain = entry["domain"]
+            for skill in entry["skills"]:
+                name = skill["name"]
+                path = ROOT / "domains" / domain / "skills" / name / "SKILL.md"
+                frontmatter = path.read_text(encoding="utf-8").split("---\n", 2)[1]
+                line = next(s for s in frontmatter.splitlines() if s.startswith("description: "))
+                description = json.loads(line.removeprefix("description: "))
+                with self.subTest(name=name):
+                    self.assertLessEqual(len(description), 1536)
+                    self.assertEqual([description], description.splitlines())
+                    self.assertIn(domain, description)
+                    self.assertIn(skill["boundary"], description)
+                    if name in render_domain_skills.ROUTING_COPY:
+                        topic = render_domain_skills.ROUTING_COPY[name]
+                        cue = (skill["capability"], topic.strip())
+                        self.assertIsNone(cues.get(cue), f"Duplicate cue for {name}")
+                        cues[cue] = name
+                        self.assertIn(topic, description)
+                        self.assertNotIn(skill["capability"], description)
+
+    def test_routing_examples_cover_each_collision_group(self) -> None:
+        targets = self.routing_groups()
+        names = {
+            skill["name"]
+            for entry in self.catalog["domains"]
+            for skill in entry["skills"]
+        }
+        path = ROOT / "tests/fixtures/skill-routing.json"
+        cases = strict_json_loads(path.read_bytes())
+        self.assertCountEqual(set(targets.values()), [case["group"] for case in cases])
+        self.assertEqual(len(cases), len({case["request"].strip() for case in cases}))
+        for case in cases:
+            with self.subTest(group=case["group"]):
+                self.assertTrue(case["request"].strip())
+                self.assertTrue(case["rationale"].strip())
+                self.assertEqual(case["group"], targets[case["expected"]])
+                self.assertIn(case["near_miss"], names)
+                self.assertNotEqual(case["expected"], case["near_miss"])
 
     def test_every_skill_binds_an_active_runtime_operation(self) -> None:
         # Given all catalog Skills and runtime operations.

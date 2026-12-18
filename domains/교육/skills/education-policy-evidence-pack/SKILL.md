@@ -1,6 +1,6 @@
 ---
 name: education-policy-evidence-pack
-description: "교육 업무의 교육정책 근거 팩 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "교육 업무 중 교육과정 개편이나 학교 교육 정책 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "교육"
   capability: "public-policy-evidence-pack"

@@ -1,6 +1,6 @@
 ---
 name: military-civil-service-statistics-evidence-brief
-description: "군무 업무의 군무 통계 근거 브리프 절차. 내부 kosis-official-statistics capability를 사용하며 draft-only 경계를 지킵니다."
+description: "군무 업무 중 군무원 직렬별 정원·현원 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "군무"
   capability: "kosis-official-statistics"

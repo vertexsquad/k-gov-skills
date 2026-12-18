@@ -1,6 +1,6 @@
 ---
 name: coast-guard-statistics-evidence-brief
-description: "해양경찰 업무의 해양경찰 통계 근거 브리프 절차. 내부 kosis-official-statistics capability를 사용하며 draft-only 경계를 지킵니다."
+description: "해양경찰 업무 중 해상 조난·구조 인원 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "해양경찰"
   capability: "kosis-official-statistics"

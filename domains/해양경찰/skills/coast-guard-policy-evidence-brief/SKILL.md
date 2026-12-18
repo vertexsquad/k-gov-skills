@@ -1,6 +1,6 @@
 ---
 name: coast-guard-policy-evidence-brief
-description: "해양경찰 업무의 해양경찰 정책·민원 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "해양경찰 업무 중 수상레저 안전관리 대책 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "해양경찰"
   capability: "public-policy-evidence-pack"

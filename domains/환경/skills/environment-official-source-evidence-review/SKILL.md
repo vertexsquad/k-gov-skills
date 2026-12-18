@@ -1,6 +1,6 @@
 ---
 name: environment-official-source-evidence-review
-description: "환경 업무의 환경 공식자료 검색 절차. 내부 disaster-geospatial-brief capability를 사용하며 draft-only 경계를 지킵니다."
+description: "환경 업무 중 환경 측정 지점의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "환경"
   capability: "disaster-geospatial-brief"

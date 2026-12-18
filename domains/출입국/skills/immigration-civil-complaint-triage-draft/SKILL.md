@@ -1,6 +1,6 @@
 ---
 name: immigration-civil-complaint-triage-draft
-description: "출입국 업무의 출입국 민원 분류·답변 초안 절차. 내부 civil-complaint-triage-draft capability를 사용하며 draft-only 경계를 지킵니다."
+description: "출입국 업무 중 비자·체류 연장 처리 지연 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "출입국"
   capability: "civil-complaint-triage-draft"

@@ -1,6 +1,6 @@
 ---
 name: cultural-heritage-statistics-evidence-brief
-description: "문화유산 업무의 문화유산 통계 근거 브리프 절차. 내부 kosis-official-statistics capability를 사용하며 draft-only 경계를 지킵니다."
+description: "문화유산 업무 중 유형별 국가유산 지정 건수 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "문화유산"
   capability: "kosis-official-statistics"

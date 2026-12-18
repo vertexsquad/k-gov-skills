@@ -1,6 +1,6 @@
 ---
 name: forestry-official-source-evidence-review
-description: "산림 업무의 산림 공식자료 검색 절차. 내부 official-source-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "산림 업무 중 임업경영체 등록 관련 정부24 안내 페이지 한 건의 제목·메타데이터 확인 요청에 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. (draft-only)"
 metadata:
   domain: "산림"
   capability: "official-source-research"

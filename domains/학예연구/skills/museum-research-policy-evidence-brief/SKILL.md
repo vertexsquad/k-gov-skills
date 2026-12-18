@@ -1,6 +1,6 @@
 ---
 name: museum-research-policy-evidence-brief
-description: "학예연구 업무의 학예연구 정책·민원 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "학예연구 업무 중 박물관 유물 수집 원칙 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "학예연구"
   capability: "public-policy-evidence-pack"

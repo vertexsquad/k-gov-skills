@@ -1,6 +1,6 @@
 ---
 name: corrections-administrative-document-review
-description: "교정 업무의 교정 행정문서 검토 절차. 내부 korean-legal-citation-verification capability를 사용하며 draft-only 경계를 지킵니다."
+description: "교정 업무 중 접견·영치금 안내문에 인용한 조문·판례의 인용 검증 요청에 사용합니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "교정"
   capability: "korean-legal-citation-verification"
