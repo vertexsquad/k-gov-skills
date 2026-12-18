@@ -1,6 +1,6 @@
 ---
 name: urban-planning-official-source-evidence-review
-description: "도시계획 업무의 도시계획 공식자료 검색 절차. 내부 land-housing-geospatial-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "도시계획 업무 중 도시관리계획 고시 등 공식 공간자료 조회 요청에 사용합니다. 실제 데이터 조회가 차단되어 공식 출처와 담당자가 직접 확인할 기준일·대상 범위를 안내합니다. (draft-only)"
 metadata:
   domain: "도시계획"
   capability: "land-housing-geospatial-research"

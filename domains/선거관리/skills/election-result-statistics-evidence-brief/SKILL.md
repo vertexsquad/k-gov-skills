@@ -1,6 +1,6 @@
 ---
 name: election-result-statistics-evidence-brief
-description: "선거관리 업무의 선거결과 통계 근거 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "선거관리 업무 중 선거구별 득표·투표율 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "선거관리"
   capability: "public-policy-evidence-pack"

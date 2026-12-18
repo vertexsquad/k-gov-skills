@@ -1,6 +1,6 @@
 ---
 name: probation-administrative-document-review
-description: "보호관찰 업무 중 준수사항 통지서에 명시한 조문·판례의 인용 검증 요청에 사용합니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
+description: "보호관찰 업무 중 조문·판례 인용을 검증할 때 사용합니다. 수강명령 안내문·준수사항 통지서에 명시한 조항 등이 대상입니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "보호관찰"
   capability: "korean-legal-citation-verification"

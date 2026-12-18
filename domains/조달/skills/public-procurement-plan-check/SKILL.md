@@ -1,6 +1,6 @@
 ---
 name: public-procurement-plan-check
-description: "조달 업무의 나라장터 발주·제재 조회 절차. 내부 public-procurement-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "조달 업무 중 나라장터 물품·용역·공사 관련 발주계획이 필요할 때 사업명·발주기관·예정금액·일정을 정리합니다. 투찰·계약은 하지 않습니다. (read-only)"
 metadata:
   domain: "조달"
   capability: "public-procurement-research"

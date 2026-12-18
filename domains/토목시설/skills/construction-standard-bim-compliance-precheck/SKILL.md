@@ -1,6 +1,6 @@
 ---
 name: construction-standard-bim-compliance-precheck
-description: "토목시설 업무의 건설기준·BIM 적합성 사전점검 절차. 내부 construction-standard-bim-compliance-precheck capability를 사용하며 draft-only 경계를 지킵니다."
+description: "토목시설 업무 중 설계도서의 건설기준 조항과 BIM 모델 속성 대조가 필요할 때 기준 버전과 증빙 누락을 점검할 목록을 만듭니다. 설계 적합성·안전성은 판정하지 않습니다. (draft-only)"
 metadata:
   domain: "토목시설"
   capability: "construction-standard-bim-compliance-precheck"

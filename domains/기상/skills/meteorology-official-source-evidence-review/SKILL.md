@@ -1,6 +1,6 @@
 ---
 name: meteorology-official-source-evidence-review
-description: "기상 업무 중 읍면동별 예보 지점의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
+description: "기상 업무 중 기상 보고서에 인용한 예보 지점 등의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "기상"
   capability: "disaster-geospatial-brief"

@@ -1,6 +1,6 @@
 ---
 name: welfare-pension-support-search
-description: "사회복지 업무의 복지·연금·지원정보 조회 차단 안내 절차. 내부 welfare-health-safety-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "사회복지 업무 중 복지급여·연금 신청 등에 관한 문의에는 실제 데이터 조회가 차단된 이유와 담당기관에 직접 확인할 항목을 안내합니다. 자격이나 안전 여부는 판단하지 않습니다. (read-only)"
 metadata:
   domain: "사회복지"
   capability: "welfare-health-safety-research"

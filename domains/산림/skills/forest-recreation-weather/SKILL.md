@@ -1,6 +1,6 @@
 ---
 name: forest-recreation-weather
-description: "산림 업무의 산림휴양·기상 조회 절차. 내부 disaster-geospatial-brief capability를 사용하며 read-only 경계를 지킵니다."
+description: "산림 업무 중 자연휴양림 방문 예정지 등의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (read-only)"
 metadata:
   domain: "산림"
   capability: "disaster-geospatial-brief"

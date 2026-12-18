@@ -1,6 +1,6 @@
 ---
 name: law-court-registry-research
-description: "사법 업무의 법령·법원공고·등기 조사 절차. 내부 korean-law-bill-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "사법 업무 중 법원 공고·등기 절차 조사에 참고할 법령을 찾을 때 법령명·ID·시행일을 정리합니다. 조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다. (read-only)"
 metadata:
   domain: "사법"
   capability: "korean-law-bill-research"

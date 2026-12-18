@@ -1,6 +1,6 @@
 ---
 name: public-record-disclosure-redaction-review
-description: "기록관리 업무의 공공기록 공개·마스킹 검토 절차. 내부 public-record-disclosure-redaction-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "기록관리 업무 중 공공기록물의 개인정보와 비공개 항목 등의 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
 metadata:
   domain: "기록관리"
   capability: "public-record-disclosure-redaction-review"

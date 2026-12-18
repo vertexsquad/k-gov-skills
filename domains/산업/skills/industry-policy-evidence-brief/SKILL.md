@@ -1,6 +1,6 @@
 ---
 name: industry-policy-evidence-brief
-description: "산업 업무 중 제조업 경쟁력 강화 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
+description: "산업 업무 중 제조업 경쟁력 강화 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "산업"
   capability: "public-policy-evidence-pack"

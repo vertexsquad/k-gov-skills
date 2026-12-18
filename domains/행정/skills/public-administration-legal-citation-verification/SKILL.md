@@ -1,6 +1,6 @@
 ---
 name: public-administration-legal-citation-verification
-description: "행정 업무의 법령 조문·판례 인용 검증 절차. 내부 korean-legal-citation-verification capability를 사용하며 draft-only 경계를 지킵니다."
+description: "행정 업무 중 조문·판례 인용을 검증할 때 사용합니다. 행정처분 근거로 제시한 조항 등이 대상입니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "행정"
   capability: "korean-legal-citation-verification"

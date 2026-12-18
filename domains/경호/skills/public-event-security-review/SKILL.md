@@ -1,6 +1,6 @@
 ---
 name: public-event-security-review
-description: "경호 업무의 공개행사 안전점검 절차. 내부 official-source-research capability를 사용하며 manual-review-only 경계를 지킵니다."
+description: "경호 업무 중 공개행사 안전점검 등에 관한 정부24 공개 안내 페이지 한 건의 제목·메타데이터만 확인할 때 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. 공개정보만 사용하며 담당자가 직접 검토합니다. (manual-review-only)"
 metadata:
   domain: "경호"
   capability: "official-source-research"

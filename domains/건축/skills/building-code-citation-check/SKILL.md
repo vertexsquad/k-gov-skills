@@ -1,6 +1,6 @@
 ---
 name: building-code-citation-check
-description: "건축 업무의 건축기준 조문 인용 점검 절차. 내부 korean-legal-citation-verification capability를 사용하며 draft-only 경계를 지킵니다."
+description: "건축 업무 중 조문·판례 인용을 검증할 때 사용합니다. 건축기준 적용 근거로 든 조항 등이 대상입니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "건축"
   capability: "korean-legal-citation-verification"

@@ -1,6 +1,6 @@
 ---
 name: tax-civil-complaint-triage-draft
-description: "세무 업무 중 세금 신고·환급 지연 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
+description: "세무 업무 중 세금 신고·환급 지연 등 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "세무"
   capability: "civil-complaint-triage-draft"

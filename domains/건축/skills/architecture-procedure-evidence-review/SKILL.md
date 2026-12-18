@@ -1,6 +1,6 @@
 ---
 name: architecture-procedure-evidence-review
-description: "건축 업무의 건축 절차·근거 검토 절차. 내부 building-permit-document-precheck capability를 사용하며 draft-only 경계를 지킵니다."
+description: "건축 업무 중 건축 인허가 신청 전 건축 절차별 적용 기준과 증빙 목록 검토가 필요할 때 누락 서류와 확인할 근거를 정리합니다. 허가 판단과 제출은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "건축"
   capability: "building-permit-document-precheck"

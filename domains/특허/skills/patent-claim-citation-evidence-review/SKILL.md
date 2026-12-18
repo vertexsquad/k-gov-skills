@@ -1,6 +1,6 @@
 ---
 name: patent-claim-citation-evidence-review
-description: "특허 업무의 특허 청구항 인용 근거 검토 절차. 내부 patent-prior-art-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "특허 업무 중 청구항 요소별 인용 문헌과 인용 위치 검토를 위해 제공한 비식별 자료를 접수하고 근거 확인 항목을 정리합니다. 특허 검색이나 신규성 판단은 하지 않습니다. (draft-only)"
 metadata:
   domain: "특허"
   capability: "patent-prior-art-evidence-pack"

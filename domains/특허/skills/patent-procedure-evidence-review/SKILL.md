@@ -1,6 +1,6 @@
 ---
 name: patent-procedure-evidence-review
-description: "특허 업무의 특허 절차·근거 검토 절차. 내부 patent-prior-art-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "특허 업무 중 특허 절차별 적용 기준과 증빙 검토를 위해 제공한 비식별 자료를 접수하고 근거 확인 항목을 정리합니다. 특허 검색이나 신규성 판단은 하지 않습니다. (draft-only)"
 metadata:
   domain: "특허"
   capability: "patent-prior-art-evidence-pack"
