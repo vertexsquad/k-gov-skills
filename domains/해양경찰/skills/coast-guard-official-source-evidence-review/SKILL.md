@@ -1,6 +1,6 @@
 ---
 name: coast-guard-official-source-evidence-review
-description: "해양경찰 업무의 해양경찰 공식자료 검색 절차. 내부 disaster-geospatial-brief capability를 사용하며 draft-only 경계를 지킵니다."
+description: "해양경찰 업무 중 연안 순찰 예정지의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "해양경찰"
   capability: "disaster-geospatial-brief"

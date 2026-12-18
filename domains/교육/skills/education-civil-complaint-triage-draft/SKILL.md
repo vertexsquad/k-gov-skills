@@ -1,6 +1,6 @@
 ---
 name: education-civil-complaint-triage-draft
-description: "교육 업무의 교육 민원 분류·답변 초안 절차. 내부 civil-complaint-triage-draft capability를 사용하며 draft-only 경계를 지킵니다."
+description: "교육 업무 중 학교생활·학사 운영 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "교육"
   capability: "civil-complaint-triage-draft"

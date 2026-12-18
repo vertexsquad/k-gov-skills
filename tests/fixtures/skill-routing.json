@@ -1,0 +1,146 @@
+[
+  {
+    "group": "agriculture-administrative-document-review",
+    "kind": "target",
+    "request": "분관에 배포할 장서 점검 공문을 비식별 처리했어. 대출 중인 책의 처리 기준과 관련해서 어떤 근거와 수치를 확인해야 할까?",
+    "expected": "library-administrative-document-review",
+    "near_miss": "library-official-source-evidence-review",
+    "rationale": "분관에 배포할 장서 점검 공문에서 처리 기준의 근거를 점검할 항목이 필요하다. 정부24 안내 페이지의 메타데이터 확인과 구별된다."
+  },
+  {
+    "group": "agriculture-official-source-evidence-review",
+    "kind": "target",
+    "request": "도서관 납본 안내의 출처 검토 메모가 필요해. 담당자가 준 정부24 공개 HTTPS 주소 한 건이 확인 대상이야. 허용된 경우에만 페이지 제목과 메타데이터를 기록하고, 조회가 막혀 있으면 수동 확인할 항목을 남겨 줘.",
+    "expected": "library-official-source-evidence-review",
+    "near_miss": "public-library-holdings-search",
+    "rationale": "도서관 안내 페이지 한 건의 출처와 확인 상태를 기록하는 일이다. 도서 소장 여부 조회와 구별되며, 정부24 정책이 비활성인 동안에는 담당자 확인으로 넘긴다."
+  },
+  {
+    "group": "agriculture-policy-evidence-brief",
+    "kind": "target",
+    "request": "농업기술센터 현장지도 사업의 교육생 지원조건을 상담할 때, 이 시스템에서 지원사업 데이터를 조회할 수 있는지부터 알려 줘. 조회가 막혀 있으면 지도 담당자가 기준일과 대상 요건을 어디에 확인할지 안내 문구를 써 줘.",
+    "expected": "rural-extension-policy-evidence-brief",
+    "near_miss": "agriculture-policy-evidence-brief",
+    "rationale": "현장지도 교육생 지원사업에 관해 조회 미제공 상태와 수동 확인 경로를 안내한다. 농가 일반 지원정책과 대상이 다르며 빈 조회 결과로 자격을 판단하지 않는다."
+  },
+  {
+    "group": "agriculture-statistics-evidence-brief",
+    "kind": "target",
+    "request": "교정시설 연보에 넣을 통계표 두 개야. 하루 평균 수용인원을 뒷받침하는 표를 골라 기준기간과 단위를 적고, 연말 현원 표는 구분해 줘.",
+    "expected": "corrections-statistics-evidence-brief",
+    "near_miss": "probation-statistics-evidence-brief",
+    "rationale": "교정시설에 수용 중인 사람의 일평균 재소 인원을 집계한다. 사회 내 보호관찰 대상자 통계와 모집단이 다르다."
+  },
+  {
+    "group": "architecture-statistics-evidence-brief",
+    "kind": "target",
+    "request": "첨부한 KOSIS 표에서 특허 출원 건수와 등록 건수를 구분해서 인용하려고 해. 표 번호와 기준연도, 단위를 각주에 쓸 수 있게 정리해 줘.",
+    "expected": "patent-statistics-evidence-brief",
+    "near_miss": "ip-policy-statistics-evidence-brief",
+    "rationale": "특허의 출원과 등록을 나눈 KOSIS 원표와 집계 단위가 필요하다. 특정 지식재산 정책이나 사업에 관한 주장은 다루지 않는다."
+  },
+  {
+    "group": "arts-culture-policy-evidence-brief",
+    "kind": "target",
+    "request": "형사조정 활성화 정책을 설명해야 해. 검찰의 제도 취지와 사건 당사자가 일반적으로 궁금해하는 참여 범위를 근거와 짝지어 줘.",
+    "expected": "prosecution-policy-evidence-brief",
+    "near_miss": "prosecution-official-source-evidence-review",
+    "rationale": "형사조정 참여 범위를 설명할 정책 자료를 만든다. 공개 자료의 소재 확인만으로는 제도 취지와 문의를 연결할 수 없다."
+  },
+  {
+    "group": "audit-records-disclosure-redaction-review",
+    "kind": "target",
+    "request": "입찰 평가조서 공개 청구 건이야. 비식별 자료를 기준으로 제안사 영업정보와 평가위원 식별정보의 부분공개·마스킹을 담당자가 검토할 때 확인할 항목을 알려 줘.",
+    "expected": "procurement-records-disclosure-redaction-review",
+    "near_miss": "audit-records-disclosure-redaction-review",
+    "rationale": "입찰 평가조서의 업체 정보와 위원 식별정보를 공개하기 전 점검할 항목을 요청한다. 감사 지적이나 제보자 보호를 검토하는 단계가 아니다."
+  },
+  {
+    "group": "coast-guard-official-source-evidence-review",
+    "kind": "target",
+    "request": "해양경찰 연안순찰 자료의 기상 각주를 검토 중이야. 지정한 해안 지점의 기상청 단기예보에서 기준일·발표 시각과 격자 좌표를 짝지어 출처 메모를 만들어 줘. 해상 안전상황 판단은 담당자가 할 거야.",
+    "expected": "coast-guard-official-source-evidence-review",
+    "near_miss": "maritime-safety-brief",
+    "rationale": "해경 자료에 쓰는 특정 격자의 단기예보 출처를 확인한다. 파고나 구조 상황을 종합해 안전 브리프를 만드는 작업과 구별된다."
+  },
+  {
+    "group": "corrections-administrative-document-review",
+    "kind": "target",
+    "request": "보호관찰소 수강명령 집행 안내문의 출석 통지 부분에서 인용 후보만 추렸어. 조·항 번호와 인용 문구가 안내 적용일 당시 공식 조문에 맞는지 대조할 검토 메모가 필요해.",
+    "expected": "probation-administrative-document-review",
+    "near_miss": "probation-compliance-search",
+    "rationale": "보호관찰소의 행정문서에 들어갈 인용 후보를 적용일의 공식 조문과 대조한다. 개별 대상자의 준수사항을 찾는 요청과 다르다."
+  },
+  {
+    "group": "customs-civil-complaint-triage-draft",
+    "kind": "target",
+    "request": "해외 직구 물품이 통관 단계에서 멈췄다는 문의야. 비식별 상담 내용을 바탕으로 관세 민원 분류와 회신 초안 작성 절차를 안내해 줘.",
+    "expected": "customs-civil-complaint-triage-draft",
+    "near_miss": "customs-law-citation-evidence-review",
+    "rationale": "직구 통관 지연 문의를 접수해 추가 확인사항과 답변 초안 작성 순서를 검토한다. 법 조항 인용을 검증할 문서는 주어지지 않았다."
+  },
+  {
+    "group": "customs-law-citation-evidence-review",
+    "kind": "target",
+    "request": "예산 이월 자료에 쓸 국가재정법 조·항과 인용문 후보를 정리했어. 해당 회계연도 기준일의 공식 조문과 대조해 근거로 채택할 수 있는지 검토해 줘.",
+    "expected": "fiscal-law-citation-evidence-review",
+    "near_miss": "fiscal-budget-execution-evidence-pack",
+    "rationale": "예산 이월의 근거 조문과 회계연도 시행본을 대조한다. 집행 실적이나 예산 증빙을 묶는 업무와 구별된다."
+  },
+  {
+    "group": "cybersecurity-procedure-evidence-review",
+    "kind": "target",
+    "request": "기관의 보안성 검토 의뢰 절차를 정리 중이야. 보안 담당자가 의뢰 단계별로 갖춰야 할 검토 기록과 기준 문서의 버전을 대조해 줘.",
+    "expected": "cybersecurity-procedure-evidence-review",
+    "near_miss": "public-it-security-checklist-review",
+    "rationale": "보안성 검토 의뢰의 단계와 제출 기록을 확인한다. 시스템의 개별 보안통제 충족 여부를 채점하는 요청과 다르다."
+  },
+  {
+    "group": "diplomatic-policy-evidence-pack",
+    "kind": "target",
+    "request": "양국 정상회담 뒤 나온 외교부 공개 발표문 두 건을 첨부했어. 기후협력 정책에 관해 양쪽이 함께 밝힌 내용과 한쪽만 언급한 입장을 근거 문단별로 묶어 줘.",
+    "expected": "diplomatic-policy-evidence-pack",
+    "near_miss": "treaty-diplomatic-document-source-check",
+    "rationale": "양국 공개 발표에 담긴 정책 주장과 상충 근거를 비교한다. 개별 조약문이나 외교문서의 출처 확인으로 끝나지 않는다."
+  },
+  {
+    "group": "disaster-law-citation-evidence-review",
+    "kind": "target",
+    "request": "소방시설 자체점검 보고 의무 자료에 넣을 조문 번호와 인용문 후보를 추렸어. 점검 당시 시행된 공식 조문과 맞는지 인용 근거를 확인해 줘.",
+    "expected": "fire-law-citation-evidence-review",
+    "near_miss": "fire-safety-standard-evidence-pack",
+    "rationale": "소방시설 점검 의무에 인용된 법 조항을 과거 시행본에 맞춰 확인한다. 시설 자체의 안전기준 적합성 검토와 다르다."
+  },
+  {
+    "group": "disaster-records-disclosure-redaction-review",
+    "kind": "target",
+    "request": "법원 사건기록 목록에 대한 공개 요청에서 소송 당사자 식별 항목을 분리할 기준을 검토해 줘.",
+    "expected": "judicial-records-disclosure-redaction-review",
+    "near_miss": "judicial-records-lifecycle-review",
+    "rationale": "법원 사건기록의 공개 과정에서 소송 당사자 식별 항목을 가려야 한다. 보존·이관·폐기 일정 검토와 구별된다."
+  },
+  {
+    "group": "infrastructure-procedure-evidence-review",
+    "kind": "target",
+    "request": "시의회 청원 회부 절차를 보고할 비식별 위원회 회의자료야. 회부일과 소관 위원회에 관한 설명마다 접수대장이나 회의록의 근거가 있는지 표시하고, 비어 있는 증빙을 짚어 줘.",
+    "expected": "local-council-procedure-evidence-review",
+    "near_miss": "local-council-agenda-draft-review",
+    "rationale": "시의회 청원 회부를 설명한 비식별 회의자료와 그 증빙을 검토한다. 의안을 상정하기 위한 문안 작성과 구별된다."
+  },
+  {
+    "group": "local-government-civil-complaint-triage-draft",
+    "kind": "target",
+    "request": "동 주민센터에서 구청 관할 생활불편 신고를 접수했어. 개인정보를 지운 신고 내용을 구청 소관별로 분류하고 구민에게 회신하기 전에 어떤 단계를 거쳐야 해?",
+    "expected": "local-government-civil-complaint-triage-draft",
+    "near_miss": "public-administration-civil-complaint-triage-draft",
+    "rationale": "주민센터에서 접수해 구청 부서에 이첩하는 생활불편 민원이다. 지방자치단체의 관할과 주민 회신이라는 단서가 함께 있다."
+  },
+  {
+    "group": "local-government-public-policy-evidence-pack",
+    "kind": "target",
+    "request": "범정부 민원서비스 개선 정책을 부처 합동회의에 설명해야 해. 중앙행정기관 공통 추진 방향과 발표 근거를 짝지은 자료를 만들어 줘.",
+    "expected": "public-administration-public-policy-evidence-pack",
+    "near_miss": "local-government-public-policy-evidence-pack",
+    "rationale": "부처 합동회의를 위한 범정부 행정서비스 정책 근거를 묶는다. 특정 시군구 자체 정책이나 주민 의견이 대상인 지방자치 분야와 구분된다."
+  }
+]

@@ -1,6 +1,6 @@
 ---
 name: labor-civil-complaint-triage-draft
-description: "고용노동 업무의 고용노동 민원 분류·답변 초안 절차. 내부 civil-complaint-triage-draft capability를 사용하며 draft-only 경계를 지킵니다."
+description: "고용노동 업무 중 임금 체불·근로시간 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "고용노동"
   capability: "civil-complaint-triage-draft"

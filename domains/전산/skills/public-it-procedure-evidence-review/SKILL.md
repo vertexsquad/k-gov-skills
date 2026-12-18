@@ -1,6 +1,6 @@
 ---
 name: public-it-procedure-evidence-review
-description: "전산 업무의 전산 절차·근거 검토 절차. 내부 public-it-project-procedure-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "전산 업무 중 정보화사업 단계별 산출물과 인수인계 점검 요청에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 승인은 하지 않습니다. (draft-only)"
 metadata:
   domain: "전산"
   capability: "public-it-project-procedure-review"

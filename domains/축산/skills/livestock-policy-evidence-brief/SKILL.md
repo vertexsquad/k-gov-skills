@@ -1,6 +1,6 @@
 ---
 name: livestock-policy-evidence-brief
-description: "축산 업무의 축산 정책·민원 브리프 절차. 내부 welfare-health-safety-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "축산 업무 중 축사 방역비 지원 문의에서 자료 조회가 차단된 이유와 담당기관 확인 항목을 정리합니다. 지원 대상 여부는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "축산"
   capability: "welfare-health-safety-research"

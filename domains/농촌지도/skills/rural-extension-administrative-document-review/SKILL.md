@@ -1,6 +1,6 @@
 ---
 name: rural-extension-administrative-document-review
-description: "농촌지도 업무의 농촌지도 행정문서 검토 절차. 내부 administrative-document-draft-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "농촌지도 업무 중 비식별 처리한 영농 시범사업 결과보고서 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "농촌지도"
   capability: "administrative-document-draft-review"

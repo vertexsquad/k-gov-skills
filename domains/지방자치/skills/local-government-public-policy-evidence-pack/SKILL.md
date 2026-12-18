@@ -1,6 +1,6 @@
 ---
 name: local-government-public-policy-evidence-pack
-description: "지방자치 업무의 정책 근거 묶음 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "지방자치 업무 중 시군구 주민참여 사업이나 자치단체 시책 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "지방자치"
   capability: "public-policy-evidence-pack"

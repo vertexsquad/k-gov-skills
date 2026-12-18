@@ -1,6 +1,6 @@
 ---
 name: judicial-records-disclosure-redaction-review
-description: "사법 업무의 사법 기록공개·비식별 검토 절차. 내부 public-record-disclosure-redaction-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "사법 업무 중 판결문·사건기록의 당사자 정보 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
 metadata:
   domain: "사법"
   capability: "public-record-disclosure-redaction-review"
