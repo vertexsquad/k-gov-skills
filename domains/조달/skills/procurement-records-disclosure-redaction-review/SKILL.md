@@ -1,6 +1,6 @@
 ---
 name: procurement-records-disclosure-redaction-review
-description: "조달 업무 중 입찰 평가표의 업체 정보와 영업비밀 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
+description: "조달 업무 중 입찰 평가표의 업체 정보와 영업비밀 등의 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
 metadata:
   domain: "조달"
   capability: "public-record-disclosure-redaction-review"

@@ -1,6 +1,6 @@
 ---
 name: fire-safety-standard-evidence-pack
-description: "소방 업무의 소방안전 기준 근거 팩 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "소방 업무 중 소방시설 안전기준 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "소방"
   capability: "public-policy-evidence-pack"

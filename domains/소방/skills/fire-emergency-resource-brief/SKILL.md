@@ -1,6 +1,6 @@
 ---
 name: fire-emergency-resource-brief
-description: "소방 업무의 응급실·재난자원 브리프 절차. 내부 disaster-geospatial-brief capability를 사용하며 draft-only 경계를 지킵니다."
+description: "소방 업무 중 구급대 출동·이송 예정지 등의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "소방"
   capability: "disaster-geospatial-brief"

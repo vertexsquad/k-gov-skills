@@ -1,6 +1,6 @@
 ---
 name: tax-policy-evidence-pack
-description: "세무 업무의 세정 정책 근거 묶음 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "세무 업무 중 납세 지원 제도 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "세무"
   capability: "public-policy-evidence-pack"

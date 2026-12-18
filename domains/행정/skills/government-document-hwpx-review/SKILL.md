@@ -1,6 +1,6 @@
 ---
 name: government-document-hwpx-review
-description: "행정 업무의 공공문서·HWPX 검토 절차. 내부 public-document-hwpx capability를 사용하며 draft-only 경계를 지킵니다."
+description: "행정 업무 중 기관 시행 공문 등 공공문서 검토 시 승인된 HWPX 파일에서 구역 수와 추출 글자 수를 정리합니다. 원문을 출력하거나 원본을 변경하지 않습니다. (draft-only)"
 metadata:
   domain: "행정"
   capability: "public-document-hwpx"

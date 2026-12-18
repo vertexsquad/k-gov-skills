@@ -1,6 +1,6 @@
 ---
 name: unification-law-citation-evidence-review
-description: "통일 업무의 통일정책 법령 인용 근거 검토 절차. 내부 korean-legal-citation-verification capability를 사용하며 draft-only 경계를 지킵니다."
+description: "통일 업무 중 조문·판례 인용을 검증할 때 사용합니다. 남북교류 정책의 근거로 든 조항 등이 대상입니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "통일"
   capability: "korean-legal-citation-verification"

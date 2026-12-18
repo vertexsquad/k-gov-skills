@@ -1,6 +1,6 @@
 ---
 name: ai-product-procurement-readiness-check
-description: "조달 업무의 AI 제품 조달 준비도 점검 절차. 내부 public-procurement-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "조달 업무 중 AI 제품 도입 준비 관련 발주계획이 필요할 때 사업명·발주기관·예정금액·일정을 정리합니다. 투찰·계약은 하지 않습니다. (draft-only)"
 metadata:
   domain: "조달"
   capability: "public-procurement-research"

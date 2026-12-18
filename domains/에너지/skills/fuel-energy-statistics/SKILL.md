@@ -1,6 +1,6 @@
 ---
 name: fuel-energy-statistics
-description: "에너지 업무의 유가·에너지통계 조회 절차. 내부 kosis-official-statistics capability를 사용하며 read-only 경계를 지킵니다."
+description: "에너지 업무 중 유종별 판매가격·에너지 소비량 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (read-only)"
 metadata:
   domain: "에너지"
   capability: "kosis-official-statistics"

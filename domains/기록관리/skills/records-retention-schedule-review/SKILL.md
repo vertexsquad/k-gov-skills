@@ -1,6 +1,6 @@
 ---
 name: records-retention-schedule-review
-description: "기록관리 업무의 기록물 보존기간표 검토 절차. 내부 public-records-lifecycle-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "기록관리 업무 중 단위과제별 보존기간표 검토 시 분류 근거와 보존기간·이관·폐기 전 확인 항목을 정리합니다. 보존기간을 확정하거나 기록물을 변경하지 않습니다. (draft-only)"
 metadata:
   domain: "기록관리"
   capability: "public-records-lifecycle-review"

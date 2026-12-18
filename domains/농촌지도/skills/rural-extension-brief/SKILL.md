@@ -1,6 +1,6 @@
 ---
 name: rural-extension-brief
-description: "농촌지도 업무의 영농지도 근거 브리프 절차. 내부 kosis-official-statistics capability를 사용하며 draft-only 경계를 지킵니다."
+description: "농촌지도 업무 중 영농지도 교육 참여 농가 수 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "농촌지도"
   capability: "kosis-official-statistics"

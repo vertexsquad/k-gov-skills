@@ -1,6 +1,6 @@
 ---
 name: bill-comparison-impact-brief
-description: "입법 업무의 법안 비교·영향 근거 브리프 절차. 내부 korean-law-bill-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "입법 업무 중 법안별 영향 비교에 참고할 법령을 찾을 때 법령명·ID·시행일을 정리합니다. 조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다. (draft-only)"
 metadata:
   domain: "입법"
   capability: "korean-law-bill-research"

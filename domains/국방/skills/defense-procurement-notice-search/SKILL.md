@@ -1,6 +1,6 @@
 ---
 name: defense-procurement-notice-search
-description: "국방 업무의 국방조달 공개공고 조회 절차. 내부 public-procurement-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "국방 업무 중 국방 분야 공개 조달 관련 발주계획이 필요할 때 사업명·발주기관·예정금액·일정을 정리합니다. 투찰·계약은 하지 않습니다. (read-only)"
 metadata:
   domain: "국방"
   capability: "public-procurement-research"

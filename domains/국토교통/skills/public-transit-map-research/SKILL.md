@@ -1,6 +1,6 @@
 ---
 name: public-transit-map-research
-description: "국토교통 업무의 대중교통·지도 경로 조사 절차. 내부 land-housing-geospatial-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "국토교통 업무 중 대중교통 노선·환승 경로 조회 요청에 사용합니다. 실제 데이터 조회가 차단되어 공식 출처와 담당자가 직접 확인할 기준일·대상 범위를 안내합니다. (read-only)"
 metadata:
   domain: "국토교통"
   capability: "land-housing-geospatial-research"

@@ -1,6 +1,6 @@
 ---
 name: ict-administrative-document-review
-description: "정보통신 업무의 정보통신 행정문서 검토 절차. 내부 public-it-project-procedure-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "정보통신 업무 중 정보통신 사업 행정문서의 절차·근거 등 절차 점검에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 승인은 하지 않습니다. (draft-only)"
 metadata:
   domain: "정보통신"
   capability: "public-it-project-procedure-review"

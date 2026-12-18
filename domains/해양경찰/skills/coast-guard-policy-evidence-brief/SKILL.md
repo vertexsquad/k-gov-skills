@@ -1,6 +1,6 @@
 ---
 name: coast-guard-policy-evidence-brief
-description: "해양경찰 업무 중 수상레저 안전관리 대책 관련 정책·민원에 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
+description: "해양경찰 업무 중 수상레저 안전관리 대책 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "해양경찰"
   capability: "public-policy-evidence-pack"

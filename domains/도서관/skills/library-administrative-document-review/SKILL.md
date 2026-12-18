@@ -1,6 +1,6 @@
 ---
 name: library-administrative-document-review
-description: "도서관 업무 중 비식별 처리한 독서문화 행사 안내문 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. (draft-only)"
+description: "도서관 업무 중 비식별 처리한 장서 점검 공문·독서문화 행사 안내문 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "도서관"
   capability: "administrative-document-draft-review"

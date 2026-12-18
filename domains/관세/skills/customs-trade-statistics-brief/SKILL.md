@@ -1,6 +1,6 @@
 ---
 name: customs-trade-statistics-brief
-description: "관세 업무의 관세 무역통계 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "관세 업무 중 품목별 수출입 실적 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "관세"
   capability: "public-policy-evidence-pack"

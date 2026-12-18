@@ -1,6 +1,6 @@
 ---
 name: local-ordinance-draft-review
-description: "지방자치 업무의 자치법규안 초안 검토 절차. 내부 local-ordinance-draft-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "지방자치 업무 중 조례안 등 자치법규안의 상위법 위임 근거와 조문 구성 검토 요청에 사용합니다. 초안에서 확인할 근거와 누락 항목을 정리하며 법률 해석과 확정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "지방자치"
   capability: "local-ordinance-draft-review"

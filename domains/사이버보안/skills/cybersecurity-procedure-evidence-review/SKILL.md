@@ -1,6 +1,6 @@
 ---
 name: cybersecurity-procedure-evidence-review
-description: "사이버보안 업무 중 정보화사업 보안성 검토 단계와 보안 산출물 점검 요청에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 승인은 하지 않습니다. (draft-only)"
+description: "사이버보안 업무 중 정보화사업 보안성 검토 단계와 보안 산출물 등 절차 점검에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 승인은 하지 않습니다. (draft-only)"
 metadata:
   domain: "사이버보안"
   capability: "public-it-project-procedure-review"

@@ -1,6 +1,6 @@
 ---
 name: local-tax-ordinance-search
-description: "세무 업무의 지방세 조례·세율 검색 절차. 내부 korean-law-bill-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "세무 업무 중 지방세 조례·세율 검토에 참고할 법령을 찾을 때 법령명·ID·시행일을 정리합니다. 조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다. (read-only)"
 metadata:
   domain: "세무"
   capability: "korean-law-bill-research"

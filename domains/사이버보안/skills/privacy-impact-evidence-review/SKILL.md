@@ -1,6 +1,6 @@
 ---
 name: privacy-impact-evidence-review
-description: "사이버보안 업무의 개인정보 영향평가 근거 검토 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "사이버보안 업무 중 개인정보 영향평가 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "사이버보안"
   capability: "public-policy-evidence-pack"

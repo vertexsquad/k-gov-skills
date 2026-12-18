@@ -1,6 +1,6 @@
 ---
 name: tourism-official-source-evidence-review
-description: "관광 업무 중 관광사업 등록 관련 정부24 안내 페이지 한 건의 제목·메타데이터 확인 요청에 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. (draft-only)"
+description: "관광 업무 중 관광사업 등록 등에 관한 정부24 공개 안내 페이지 한 건의 제목·메타데이터만 확인할 때 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. 검토 초안만 작성합니다. (draft-only)"
 metadata:
   domain: "관광"
   capability: "official-source-research"

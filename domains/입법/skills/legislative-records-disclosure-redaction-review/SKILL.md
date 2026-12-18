@@ -1,6 +1,6 @@
 ---
 name: legislative-records-disclosure-redaction-review
-description: "입법 업무 중 법안 심사자료의 진술인 정보 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
+description: "입법 업무 중 법안 심사자료의 진술인 정보 등의 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
 metadata:
   domain: "입법"
   capability: "public-record-disclosure-redaction-review"

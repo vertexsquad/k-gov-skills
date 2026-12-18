@@ -1,6 +1,6 @@
 ---
 name: public-administration-civil-complaint-triage-draft
-description: "행정 업무 중 중앙부처 소관이나 부처 간 이송 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
+description: "행정 업무 중 중앙부처 소관이나 부처 간 이송 등 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "행정"
   capability: "civil-complaint-triage-draft"
