@@ -1,6 +1,6 @@
 ---
 name: fire-response-statistics-brief
-description: "소방 업무 중 화재 출동 건수·현장 도착 시간 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
+description: "소방 업무 중 화재 출동 건수·현장 도착 시간 등 수치의 출처나 비교표가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 KOSIS 통계표에서 표 번호·기간·단위와 누락 항목을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "소방"
   capability: "kosis-official-statistics"

@@ -1,6 +1,6 @@
 ---
 name: public-procurement-plan-check
-description: "조달 업무 중 나라장터 물품·용역·공사 관련 발주계획이 필요할 때 사업명·발주기관·예정금액·일정을 정리합니다. 투찰·계약은 하지 않습니다. (read-only)"
+description: "조달 업무 중 나라장터 물품·용역·공사 관련 발주계획을 검토할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 발주계획에서 사업명·발주기관·예정금액·일정을 정리합니다. 투찰·계약은 하지 않습니다. (read-only)"
 metadata:
   domain: "조달"
   capability: "public-procurement-research"

@@ -1,6 +1,6 @@
 ---
 name: labor-law-citation-evidence-review
-description: "고용노동 업무 중 조문·판례 인용을 검증할 때 사용합니다. 근로조건·임금 산정 근거로 든 조항 등이 대상입니다. 공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다. (draft-only)"
+description: "고용노동 업무 중 조문·판례 인용 검증 절차를 확인할 때 사용합니다. 근로조건·임금 산정 근거로 든 조항 등이 대상입니다. 공식 원문 조회가 차단되어 현재는 합성 예제만 검증할 수 있습니다. 법적 효력은 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "고용노동"
   capability: "korean-legal-citation-verification"

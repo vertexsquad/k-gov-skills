@@ -95,6 +95,16 @@ class GeneratedSkillContractTest(unittest.TestCase):
                     if operation.endswith("/blocked-dataset-query/v1"):
                         self.assertIn("조회가 차단", description)
                         self.assertIn("직접 확인", description)
+                    if operation.endswith("/verify-citations/v1"):
+                        self.assertIn("공식 원문 조회가 차단", description)
+                        self.assertIn("합성 예제만 검증", description)
+                    if operation.endswith((
+                        "/query-statistics/v1",
+                        "/query-village-forecast/v1",
+                        "/query-order-plans/v1",
+                    )):
+                        self.assertIn("자동 조회가 차단", description)
+                        self.assertIn("담당자가 확보한", description)
                     if operation.endswith("/search-laws/v1"):
                         for term in ("자동 검색이 차단", "담당자가 확보한 검색 결과", "법령명·ID·시행일"):
                             self.assertIn(term, description)
