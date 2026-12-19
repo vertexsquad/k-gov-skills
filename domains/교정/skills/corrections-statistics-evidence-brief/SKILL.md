@@ -1,6 +1,6 @@
 ---
 name: corrections-statistics-evidence-brief
-description: "교정 업무 중 수용자 수·교정시설 수용률 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
+description: "교정 업무 중 수용자 수·교정시설 수용률 등 수치의 출처나 비교표가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 KOSIS 통계표에서 표 번호·기간·단위와 누락 항목을 정리합니다. 인과관계는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "교정"
   capability: "kosis-official-statistics"

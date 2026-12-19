@@ -1,6 +1,6 @@
 ---
 name: environment-air-water-waste
-description: "환경 업무 중 대기·수질 관측 지점 등의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (read-only)"
+description: "환경 업무 중 대기·수질 관측 지점 등의 기상 근거가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 기상청 단기예보에서 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (read-only)"
 metadata:
   domain: "환경"
   capability: "disaster-geospatial-brief"

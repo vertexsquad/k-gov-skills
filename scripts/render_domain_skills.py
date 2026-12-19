@@ -345,7 +345,8 @@ ROUTING_COPY = {
 
 ROUTING_TEMPLATES = {
     "kosis-official-statistics": (
-        "{topic} 등 수치의 출처나 비교표가 필요할 때 KOSIS 통계표 번호·기간·단위와 누락을 정리합니다. "
+        "{topic} 등 수치의 출처나 비교표가 필요할 때 사용합니다. "
+        "자동 조회가 차단되어 담당자가 확보한 KOSIS 통계표에서 표 번호·기간·단위와 누락 항목을 정리합니다. "
         "인과관계는 판단하지 않습니다."
     ),
     "official-source-research": (
@@ -373,15 +374,16 @@ ROUTING_TEMPLATES = {
         "공개 결정은 담당자가 합니다."
     ),
     "korean-legal-citation-verification": (
-        "조문·판례 인용을 검증할 때 사용합니다. {topic} 조항 등이 대상입니다. "
-        "공식 원문과의 불일치·근거 공백을 표시하며 법적 효력은 판단하지 않습니다."
+        "조문·판례 인용 검증 절차를 확인할 때 사용합니다. {topic} 조항 등이 대상입니다. "
+        "공식 원문 조회가 차단되어 현재는 합성 예제만 검증할 수 있습니다. 법적 효력은 판단하지 않습니다."
     ),
     "public-it-project-procedure-review": (
         "{topic} 등 절차 점검에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 "
         "승인은 하지 않습니다."
     ),
     "disaster-geospatial-brief": (
-        "{topic} 등의 기상 근거를 요청할 때 기상청 단기예보의 기준시각·격자와 출처를 정리합니다. "
+        "{topic} 등의 기상 근거가 필요할 때 사용합니다. "
+        "자동 조회가 차단되어 담당자가 확보한 기상청 단기예보에서 기준시각·격자와 출처를 정리합니다. "
         "현장 안전 판단은 담당자에게 맡깁니다."
     ),
     "building-permit-document-precheck": (
@@ -422,7 +424,8 @@ ROUTING_TEMPLATES = {
         "원문을 출력하거나 원본을 변경하지 않습니다."
     ),
     "public-procurement-research": (
-        "{topic} 관련 발주계획이 필요할 때 사업명·발주기관·예정금액·일정을 정리합니다. "
+        "{topic} 관련 발주계획을 검토할 때 사용합니다. "
+        "자동 조회가 차단되어 담당자가 확보한 발주계획에서 사업명·발주기관·예정금액·일정을 정리합니다. "
         "투찰·계약은 하지 않습니다."
     ),
     "public-records-lifecycle-review": (
