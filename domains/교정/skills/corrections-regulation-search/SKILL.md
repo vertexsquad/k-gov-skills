@@ -1,6 +1,6 @@
 ---
 name: corrections-regulation-search
-description: "교정 업무 중 교정시설 운영 규정 확인에 참고할 법령을 찾을 때 법령명·ID·시행일을 정리합니다. 조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다. (read-only)"
+description: "교정 업무 중 교정시설 운영 규정 확인에 참고할 법령이 필요할 때 사용합니다. 자동 검색이 차단되어 담당자가 확보한 검색 결과에서 법령명·ID·시행일만 정리합니다. 조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다. (read-only)"
 metadata:
   domain: "교정"
   capability: "korean-law-bill-research"

@@ -95,6 +95,9 @@ class GeneratedSkillContractTest(unittest.TestCase):
                     if operation.endswith("/blocked-dataset-query/v1"):
                         self.assertIn("조회가 차단", description)
                         self.assertIn("직접 확인", description)
+                    if operation.endswith("/search-laws/v1"):
+                        for term in ("자동 검색이 차단", "담당자가 확보한 검색 결과", "법령명·ID·시행일"):
+                            self.assertIn(term, description)
                     if operation.endswith("/inspect-page/v1"):
                         for term in ("정부24", "제목", "메타데이터", "자동 조회가 차단"):
                             self.assertIn(term, description)
@@ -107,10 +110,9 @@ class GeneratedSkillContractTest(unittest.TestCase):
             "도서관", "library-official-source-evidence-review"
         )
         for term in (
-            "사립도서관 등록", "납본", "정부24", "한 건", "제목", "메타데이터", "차단", "담당자"
+            "사립도서관 등록·도서 납본 등에 관한", "정부24", "한 건", "제목", "메타데이터", "차단", "담당자"
         ):
             self.assertIn(term, description)
-        self.assertRegex(description, r" 등|예시|예를 들어|같은")
 
     def test_routing_examples_cover_each_collision_group(self) -> None:
         targets = self.routing_groups()
