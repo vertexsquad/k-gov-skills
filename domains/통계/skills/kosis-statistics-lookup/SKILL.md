@@ -1,6 +1,6 @@
 ---
 name: kosis-statistics-lookup
-description: "통계 업무의 KOSIS 공식통계 조회 절차. 내부 kosis-official-statistics capability를 사용하며 read-only 경계를 지킵니다."
+description: "통계 업무 중 국가통계표의 지역별 지표 등 수치의 출처나 비교표가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 KOSIS 통계표에서 표 번호·기간·단위와 누락 항목을 정리합니다. 인과관계는 판단하지 않습니다. (read-only)"
 metadata:
   domain: "통계"
   capability: "kosis-official-statistics"

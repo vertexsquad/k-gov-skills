@@ -1,6 +1,6 @@
 ---
 name: police-records-disclosure-redaction-review
-description: "경찰 업무 중 신고·수사기록의 신고인 정보 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
+description: "경찰 업무 중 신고·수사기록의 신고인 정보 등의 공개 범위를 검토할 때 비식별 자료를 바탕으로 부분공개·마스킹 확인 항목을 정리합니다. 공개 결정은 담당자가 합니다. (draft-only)"
 metadata:
   domain: "경찰"
   capability: "public-record-disclosure-redaction-review"

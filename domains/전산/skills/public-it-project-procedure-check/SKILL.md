@@ -1,6 +1,6 @@
 ---
 name: public-it-project-procedure-check
-description: "전산 업무의 공공 정보화사업 절차 점검 절차. 내부 public-it-project-procedure-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "전산 업무 중 공공 정보화사업 발주·검수 절차 등 절차 점검에 사용합니다. 비식별 자료로 담당자가 확인할 절차·증빙 항목을 정리하며 승인은 하지 않습니다. (draft-only)"
 metadata:
   domain: "전산"
   capability: "public-it-project-procedure-review"

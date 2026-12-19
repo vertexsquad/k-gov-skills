@@ -1,6 +1,6 @@
 ---
 name: security-protection-statistics-evidence-brief
-description: "경호 업무의 경호 통계 근거 브리프 절차. 내부 kosis-official-statistics capability를 사용하며 manual-review-only 경계를 지킵니다."
+description: "경호 업무 중 공개된 행사 경호 지원 건수 등 수치의 출처나 비교표가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 KOSIS 통계표에서 표 번호·기간·단위와 누락 항목을 정리합니다. 인과관계는 판단하지 않습니다. 공개정보만 사용하며 담당자가 직접 검토합니다. (manual-review-only)"
 metadata:
   domain: "경호"
   capability: "kosis-official-statistics"

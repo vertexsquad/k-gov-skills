@@ -1,6 +1,6 @@
 ---
 name: labor-civil-complaint-triage-draft
-description: "고용노동 업무 중 임금 체불·근로시간 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
+description: "고용노동 업무 중 임금 체불·근로시간 등 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "고용노동"
   capability: "civil-complaint-triage-draft"

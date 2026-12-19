@@ -1,6 +1,6 @@
 ---
 name: court-statistics-evidence-brief
-description: "사법 업무의 법원 통계 근거 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "사법 업무 중 법원 사건 접수·처리 통계 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "사법"
   capability: "public-policy-evidence-pack"

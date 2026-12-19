@@ -1,6 +1,6 @@
 ---
 name: security-protection-policy-evidence-brief
-description: "경호 업무의 경호 정책·민원 브리프 절차. 내부 public-policy-evidence-pack capability를 사용하며 manual-review-only 경계를 지킵니다."
+description: "경호 업무 중 공개 행사 경호 기준 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. 공개정보만 사용하며 담당자가 직접 검토합니다. (manual-review-only)"
 metadata:
   domain: "경호"
   capability: "public-policy-evidence-pack"

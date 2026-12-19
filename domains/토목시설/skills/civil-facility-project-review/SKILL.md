@@ -1,6 +1,6 @@
 ---
 name: civil-facility-project-review
-description: "토목시설 업무의 공사·시설점검 자료 조사 절차. 내부 land-housing-geospatial-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "토목시설 업무 중 공사 구간·시설점검 위치 조회 요청에 사용합니다. 실제 데이터 조회가 차단되어 공식 출처와 담당자가 직접 확인할 기준일·대상 범위를 안내합니다. (draft-only)"
 metadata:
   domain: "토목시설"
   capability: "land-housing-geospatial-research"

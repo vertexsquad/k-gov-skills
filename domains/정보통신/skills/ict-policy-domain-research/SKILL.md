@@ -1,6 +1,6 @@
 ---
 name: ict-policy-domain-research
-description: "정보통신 업무의 WHOIS·정보통신 정책 조사 절차. 내부 official-source-research capability를 사용하며 read-only 경계를 지킵니다."
+description: "정보통신 업무 중 도메인 등록·정보통신 정책 등에 관한 정부24 공개 안내 페이지 한 건의 제목·메타데이터만 확인할 때 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. 읽기 전용이며 실제 업무 데이터는 조회하지 않습니다. (read-only)"
 metadata:
   domain: "정보통신"
   capability: "official-source-research"

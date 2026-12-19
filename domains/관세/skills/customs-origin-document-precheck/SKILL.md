@@ -1,6 +1,6 @@
 ---
 name: customs-origin-document-precheck
-description: "관세 업무의 원산지 증빙서류 사전점검 절차. 내부 regulated-trade-procedure-precheck capability를 사용하며 draft-only 경계를 지킵니다."
+description: "관세 업무 중 협정별 원산지 기준과 품목별 증빙 사전점검 요청에 사용합니다. 품목번호·유효기간과 미비 서류를 확인할 목록을 만들며 원산지 판정·신고는 하지 않습니다. (draft-only)"
 metadata:
   domain: "관세"
   capability: "regulated-trade-procedure-precheck"

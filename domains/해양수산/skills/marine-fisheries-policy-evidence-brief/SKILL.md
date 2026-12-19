@@ -1,6 +1,6 @@
 ---
 name: marine-fisheries-policy-evidence-brief
-description: "해양수산 업무 중 어가 경영 안정 지원 문의에서 자료 조회가 차단된 이유와 담당기관 확인 항목을 정리합니다. 지원 대상 여부는 판단하지 않습니다. (draft-only)"
+description: "해양수산 업무 중 어가 경영 안정 등에 관한 문의에는 실제 데이터 조회가 차단된 이유와 담당기관에 직접 확인할 항목을 안내합니다. 자격이나 안전 여부는 판단하지 않습니다. (draft-only)"
 metadata:
   domain: "해양수산"
   capability: "welfare-health-safety-research"

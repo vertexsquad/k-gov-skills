@@ -1,6 +1,6 @@
 ---
 name: customs-civil-complaint-triage-draft
-description: "관세 업무 중 해외 직구 통관 지연·관세 부과 관련 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
+description: "관세 업무 중 해외 직구 통관 지연·관세 부과 등 비식별 민원의 분류나 회신이 필요할 때 소관 검토와 답변 초안 작성 절차를 안내합니다. 처분·발송은 하지 않습니다. (draft-only)"
 metadata:
   domain: "관세"
   capability: "civil-complaint-triage-draft"

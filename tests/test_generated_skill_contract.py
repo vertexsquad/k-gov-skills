@@ -51,15 +51,26 @@ class GeneratedSkillContractTest(unittest.TestCase):
         self.assertEqual(149, len(targets))
         return targets
 
-    def test_routing_copy_matches_only_colliding_skills(self) -> None:
-        targets = self.routing_groups()
+    def test_routing_copy_covers_catalog(self) -> None:
+        skills = [
+            skill for domain in self.catalog["domains"] for skill in domain["skills"]
+        ]
         phrases = render_domain_skills.ROUTING_COPY
-        self.assertEqual(set(targets), set(phrases))
-        for name, text in phrases.items():
+        templates = render_domain_skills.ROUTING_TEMPLATES
+        self.assertEqual({s["name"] for s in skills}, set(phrases))
+        self.assertEqual({s["capability"] for s in skills}, set(templates))
+        for name, text in [*phrases.items(), *templates.items()]:
             with self.subTest(name=name):
                 self.assertIsInstance(text, str)
                 self.assertTrue(text.strip())
+                self.assertEqual(text, text.strip())
                 self.assertEqual([text], text.splitlines())
+
+    def generated_description(self, domain: str, name: str) -> str:
+        path = ROOT / "domains" / domain / "skills" / name / "SKILL.md"
+        frontmatter = path.read_text(encoding="utf-8").split("---\n", 2)[1]
+        line = next(s for s in frontmatter.splitlines() if s.startswith("description: "))
+        return json.loads(line.removeprefix("description: "))
 
     def test_generated_routing_descriptions(self) -> None:
         cues = {}
@@ -67,22 +78,51 @@ class GeneratedSkillContractTest(unittest.TestCase):
             domain = entry["domain"]
             for skill in entry["skills"]:
                 name = skill["name"]
-                path = ROOT / "domains" / domain / "skills" / name / "SKILL.md"
-                frontmatter = path.read_text(encoding="utf-8").split("---\n", 2)[1]
-                line = next(s for s in frontmatter.splitlines() if s.startswith("description: "))
-                description = json.loads(line.removeprefix("description: "))
+                description = self.generated_description(domain, name)
                 with self.subTest(name=name):
                     self.assertLessEqual(len(description), 1536)
                     self.assertEqual([description], description.splitlines())
                     self.assertIn(domain, description)
                     self.assertIn(skill["boundary"], description)
-                    if name in render_domain_skills.ROUTING_COPY:
-                        topic = render_domain_skills.ROUTING_COPY[name]
-                        cue = (skill["capability"], topic.strip())
-                        self.assertIsNone(cues.get(cue), f"Duplicate cue for {name}")
-                        cues[cue] = name
-                        self.assertIn(topic, description)
-                        self.assertNotIn(skill["capability"], description)
+                    self.assertNotIn("capability를 사용하며", description)
+                    self.assertNotIn(skill["capability"], description)
+                    topic = render_domain_skills.ROUTING_COPY[name]
+                    cue = (skill["capability"], topic.strip())
+                    self.assertIsNone(cues.get(cue), f"Duplicate cue for {name}")
+                    cues[cue] = name
+                    self.assertIn(topic, description)
+                    operation = skill["runtime_binding"]["operation"]
+                    if operation.endswith("/blocked-dataset-query/v1"):
+                        self.assertIn("조회가 차단", description)
+                        self.assertIn("직접 확인", description)
+                    if operation.endswith("/verify-citations/v1"):
+                        self.assertIn("공식 원문 조회가 차단", description)
+                        self.assertIn("합성 예제만 검증", description)
+                    if operation.endswith((
+                        "/query-statistics/v1",
+                        "/query-village-forecast/v1",
+                        "/query-order-plans/v1",
+                    )):
+                        self.assertIn("자동 조회가 차단", description)
+                        self.assertIn("담당자가 확보한", description)
+                    if operation.endswith("/search-laws/v1"):
+                        for term in ("자동 검색이 차단", "담당자가 확보한 검색 결과", "법령명·ID·시행일"):
+                            self.assertIn(term, description)
+                    if operation.endswith("/inspect-page/v1"):
+                        for term in ("정부24", "제목", "메타데이터", "자동 조회가 차단"):
+                            self.assertIn(term, description)
+                    if skill["boundary"] == "manual-review-only":
+                        self.assertIn("공개정보", description)
+                        self.assertIn("담당자가 직접 검토", description)
+
+    def test_library_registration_is_an_example_not_a_scope_limit(self) -> None:
+        description = self.generated_description(
+            "도서관", "library-official-source-evidence-review"
+        )
+        for term in (
+            "사립도서관 등록·도서 납본 등에 관한", "정부24", "한 건", "제목", "메타데이터", "차단", "담당자"
+        ):
+            self.assertIn(term, description)
 
     def test_routing_examples_cover_each_collision_group(self) -> None:
         targets = self.routing_groups()

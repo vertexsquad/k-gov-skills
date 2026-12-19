@@ -1,6 +1,6 @@
 ---
 name: kma-weather-forecast
-description: "기상 업무의 기상청 예보 조회 절차. 내부 disaster-geospatial-brief capability를 사용하며 read-only 경계를 지킵니다."
+description: "기상 업무 중 읍면동별 강수·기온 예보 대상지 등의 기상 근거가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 기상청 단기예보에서 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (read-only)"
 metadata:
   domain: "기상"
   capability: "disaster-geospatial-brief"

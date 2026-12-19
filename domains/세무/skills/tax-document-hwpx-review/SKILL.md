@@ -1,6 +1,6 @@
 ---
 name: tax-document-hwpx-review
-description: "세무 업무의 세무 공문서 HWPX 검토 절차. 내부 public-document-hwpx capability를 사용하며 draft-only 경계를 지킵니다."
+description: "세무 업무 중 납세 고지서 등 세무 공문서 검토 시 승인된 HWPX 파일에서 구역 수와 추출 글자 수를 정리합니다. 원문을 출력하거나 원본을 변경하지 않습니다. (draft-only)"
 metadata:
   domain: "세무"
   capability: "public-document-hwpx"

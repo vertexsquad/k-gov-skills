@@ -1,6 +1,6 @@
 ---
 name: local-council-agenda-draft-review
-description: "지방의회 업무의 지방의회 의안·상정안 초안 검토 절차. 내부 administrative-document-draft-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "지방의회 업무 중 비식별 처리한 지방의회 상정 의안 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "지방의회"
   capability: "administrative-document-draft-review"

@@ -1,6 +1,6 @@
 ---
 name: korean-patent-lookup
-description: "특허 업무의 특허 선행기술 근거 입력 검토 접수 절차. 내부 patent-prior-art-evidence-pack capability를 사용하며 read-only 경계를 지킵니다."
+description: "특허 업무 중 선행기술 문헌의 공개번호·공개일 등 근거 자료 검토를 위해 제공한 비식별 자료를 접수하고 근거 확인 항목을 정리합니다. 특허 검색이나 신규성 판단은 하지 않습니다. (read-only)"
 metadata:
   domain: "특허"
   capability: "patent-prior-art-evidence-pack"

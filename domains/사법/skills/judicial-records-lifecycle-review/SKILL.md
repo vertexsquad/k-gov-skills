@@ -1,6 +1,6 @@
 ---
 name: judicial-records-lifecycle-review
-description: "사법 업무의 사법 기록물 생애주기 검토 절차. 내부 public-records-lifecycle-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "사법 업무 중 재판기록 이관·폐기 검토 시 분류 근거와 보존기간·이관·폐기 전 확인 항목을 정리합니다. 보존기간을 확정하거나 기록물을 변경하지 않습니다. (draft-only)"
 metadata:
   domain: "사법"
   capability: "public-records-lifecycle-review"

@@ -1,6 +1,6 @@
 ---
 name: disaster-public-message-draft-review
-description: "재난안전 업무의 재난 공공안내문 초안 검토 절차. 내부 disaster-geospatial-brief capability를 사용하며 draft-only 경계를 지킵니다."
+description: "재난안전 업무 중 주민 대피 안내문에 넣을 대상 지역 등의 기상 근거가 필요할 때 사용합니다. 자동 조회가 차단되어 담당자가 확보한 기상청 단기예보에서 기준시각·격자와 출처를 정리합니다. 현장 안전 판단은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "재난안전"
   capability: "disaster-geospatial-brief"

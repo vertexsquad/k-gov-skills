@@ -1,6 +1,6 @@
 ---
 name: public-ai-impact-assessment-draft-review
-description: "행정 업무의 공공 AI 영향평가 초안 검토 절차. 내부 public-ai-governance-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "행정 업무 중 AI 영향평가서의 권리·안전 영향과 완화조치 등을 검토할 때 사용합니다. 초안의 근거와 담당자 확인 항목을 정리하며 위험 등급·운영 승인 여부는 결정하지 않습니다. (draft-only)"
 metadata:
   domain: "행정"
   capability: "public-ai-governance-review"

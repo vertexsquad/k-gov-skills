@@ -1,6 +1,6 @@
 ---
 name: official-notice-multilingual-translation-review
-description: "행정 업무의 공공안내 다국어 번역 검토 절차. 내부 official-notice-multilingual-translation-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "행정 업무 중 민원 안내문 등 공공안내문 번역을 검토할 때 원문과 대조할 공식 용어·숫자·날짜를 정리합니다. 언어별 감수와 게시 승인은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "행정"
   capability: "official-notice-multilingual-translation-review"

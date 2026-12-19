@@ -1,6 +1,6 @@
 ---
 name: education-records-lifecycle-review
-description: "교육행정 업무의 교육기록 생애주기 검토 절차. 내부 public-records-lifecycle-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "교육행정 업무 중 학교·교육청 기록물 보존 검토 시 분류 근거와 보존기간·이관·폐기 전 확인 항목을 정리합니다. 보존기간을 확정하거나 기록물을 변경하지 않습니다. (draft-only)"
 metadata:
   domain: "교육행정"
   capability: "public-records-lifecycle-review"

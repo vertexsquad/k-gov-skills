@@ -1,6 +1,6 @@
 ---
 name: statistics-quality-evidence-pack
-description: "통계 업무의 국가통계 품질 근거 팩 절차. 내부 public-policy-evidence-pack capability를 사용하며 draft-only 경계를 지킵니다."
+description: "통계 업무 중 국가통계 품질 진단 등에 관한 정책·민원 근거가 필요할 때 주장별로 공식 출처와 상충·미확인 사항을 묶습니다. 결정은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "통계"
   capability: "public-policy-evidence-pack"

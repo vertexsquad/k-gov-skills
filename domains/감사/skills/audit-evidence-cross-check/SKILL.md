@@ -1,6 +1,6 @@
 ---
 name: audit-evidence-cross-check
-description: "감사 업무의 감사 증빙 교차검증 절차. 내부 official-source-research capability를 사용하며 draft-only 경계를 지킵니다."
+description: "감사 업무 중 감사 증빙의 발급 출처 등에 관한 정부24 공개 안내 페이지 한 건의 제목·메타데이터만 확인할 때 사용합니다. 자동 조회가 차단되어 담당자가 확인할 항목을 정리합니다. 검토 초안만 작성합니다. (draft-only)"
 metadata:
   domain: "감사"
   capability: "official-source-research"

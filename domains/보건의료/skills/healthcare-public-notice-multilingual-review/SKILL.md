@@ -1,6 +1,6 @@
 ---
 name: healthcare-public-notice-multilingual-review
-description: "보건의료 업무의 보건의료 공지 다국어 검토 절차. 내부 official-notice-multilingual-translation-review capability를 사용하며 draft-only 경계를 지킵니다."
+description: "보건의료 업무 중 진료·검진 등 보건의료 공지 번역을 검토할 때 원문과 대조할 공식 용어·숫자·날짜를 정리합니다. 언어별 감수와 게시 승인은 담당자에게 맡깁니다. (draft-only)"
 metadata:
   domain: "보건의료"
   capability: "official-notice-multilingual-translation-review"

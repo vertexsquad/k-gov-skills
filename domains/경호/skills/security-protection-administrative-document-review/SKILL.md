@@ -1,6 +1,6 @@
 ---
 name: security-protection-administrative-document-review
-description: "경호 업무의 경호 행정문서 검토 절차. 내부 administrative-document-draft-review capability를 사용하며 manual-review-only 경계를 지킵니다."
+description: "경호 업무 중 비식별 처리한 공개 행사 안전관리 보고서 등 행정문서를 검토할 때 사용합니다. 초안의 수치·인용·증빙 확인 항목을 정리하고 결재는 담당자에게 맡깁니다. 공개정보만 사용하며 담당자가 직접 검토합니다. (manual-review-only)"
 metadata:
   domain: "경호"
   capability: "administrative-document-draft-review"
