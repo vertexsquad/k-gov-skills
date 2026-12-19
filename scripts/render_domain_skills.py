@@ -393,7 +393,8 @@ ROUTING_TEMPLATES = {
         "설계 적합성·안전성은 판정하지 않습니다."
     ),
     "korean-law-bill-research": (
-        "{topic}에 참고할 법령을 찾을 때 법령명·ID·시행일을 정리합니다. "
+        "{topic}에 참고할 법령이 필요할 때 사용합니다. "
+        "자동 검색이 차단되어 담당자가 확보한 검색 결과에서 법령명·ID·시행일만 정리합니다. "
         "조문 원문·개정 이력·의안·표결·회의록은 별도로 확인해야 합니다."
     ),
     "land-housing-geospatial-research": (
